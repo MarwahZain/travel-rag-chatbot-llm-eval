@@ -1,11 +1,15 @@
-## What is the refund if I cancel a holiday package?
-Cancellations more than 30 days before departure get a full refund minus an USD 150 admin fee. Cancellations 14 to 30 days before departure get a 50% refund. Cancellations less than 14 days before departure get no refund.
+## What is the refund policy if I cancel my trip?
 
-## How long does a refund take?
-Refunds are returned to the original payment method within 10 working days of approval. Refunds for flight-only bookings can take up to 8 weeks, because they depend on the airline.
+Refund amounts depend on how many days before departure you submit your cancellation request to refunds@yohotravel.example. Cancellations made more than 30 days before departure receive a 100% refund minus a USD 75 processing fee, cancellations made 14 to 30 days before departure receive a 50% refund, and cancellations made less than 14 days before departure receive no refund.
 
-## What happens if the airline cancels my flight?
-If the airline cancels your flight, you can choose a free rebooking on the next available flight or a full refund with no admin fee. We notify you by email and SMS as soon as the airline informs us.
+## Are non-refundable bookings ever eligible for a refund?
 
-## Does travel insurance cover cancellations?
-YOHO Travel Protect costs USD 95 per traveller per trip and refunds 100% of the package price if you cancel for a covered reason, such as illness with a doctor's certificate. It must be bought within 7 days of booking.
+Standard non-refundable tickets and hotel stays cannot be refunded for voluntary schedule changes or personal reasons. However, this restriction is overridden if a traveler experiences a documented medical emergency or jury duty summons, in which case YOHO Travel waives the cancellation penalty and issues a full refund minus a USD 40 documentation verification fee. You must submit official proof to claims@yohotravel.example within 14 days of the scheduled travel date.
+
+## How long does it take to receive my approved refund?
+
+Once your cancellation is confirmed, YOHO Travel processes the refund back to your original payment method within 7 business days. Depending on your financial institution, it may take an additional 5 to 10 business days for the funds to appear on your statement. If you have not received your funds after 17 business days total, please call 800 0000 000 with your reference number.
+
+## What happens if my flight or tour is canceled by the operator?
+
+If an airline or tour operator cancels your scheduled service, you are entitled to a full 100% refund of the unused portion of your booking with zero administrative fees. Alternatively, you may choose to accept a travel voucher worth 110% of the original ticket price, up to a maximum bonus value of USD 300. Travel vouchers remain valid for 24 months from the date of issue.
