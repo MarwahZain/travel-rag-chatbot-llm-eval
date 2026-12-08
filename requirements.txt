@@ -1,4 +1,4 @@
-google-genai
-chromadb
-python-dotenv
-pytest
+chromadb==1.5.9
+google-genai==3.6.1
+pytest==9.2.0
+python-dotenv==1.2.4
