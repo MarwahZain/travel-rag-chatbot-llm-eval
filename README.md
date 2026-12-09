@@ -153,6 +153,7 @@ docs/                   test cases, test runs, commands
 - [x] **M1** RAG chatbot
 - [x] **M2** Golden dataset
 - [x] **M3** Deterministic checks
+- [ ] **M4** Docker Images
 
 
 ## Limits
